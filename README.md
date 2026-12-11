@@ -40,6 +40,7 @@ Find and validate a content-market opportunity using evidence, competitor analys
 
 ## Initial research
 
+- [Early 2026 evidence scan](research/early-2026-evidence.md)
 - [Initial market map](research/initial-market-map.md)
 - [Monetization reality and YPP gates](research/monetization-reality.md)
 - [Viral outlier research method](research/viral-outlier-method.md)
